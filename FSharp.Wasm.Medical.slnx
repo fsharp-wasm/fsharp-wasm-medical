@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FSharp.Wasm.Medical/FSharp.Wasm.Medical.fsproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Medical.Tests/Medical.Tests.fsproj" />
+    <Project Path="tests/Medical.WasmTests/Medical.WasmTests.fsproj" />
+  </Folder>
+</Solution>

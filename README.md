@@ -1,0 +1,19 @@
+# fsharp-wasm-medical
+
+The planning core of a medical information and planning system (doctor, veterinarian, laboratory, science), in F# for .NET and WebAssembly GC.
+
+`FSharp.Wasm.Medical` holds what any such system plans with, and nothing of medicine itself:
+
+- `Time`: instants and civil dates in whole minutes (the calendar arithmetic follows Howard Hinnant's public-domain algorithms),
+- `Interval`: half-open intervals of minutes (overlap, intersection, difference),
+- `Planning`: the opening hours of a person, a room or a device; appointments; a `Schedule` that books, cancels and reschedules, refuses a double booking and says **every** reason why (outside the hours, occupied), and finds the common free time of several resources as slots on the grid of the clock.
+
+It holds no personal data: the subject of an appointment is an opaque id. See `AGENTS.md` for the rules of this domain.
+
+```bash
+git submodule update --init
+bash build/test.sh dotnet     # the suites under .NET
+bash build/test.sh wasm       # the same suites compiled to WebAssembly GC (needs FSHARP_WASM_DIR and FSHARP_COMPILER, wasm-tools, node)
+```
+
+Licensed under Apache-2.0.

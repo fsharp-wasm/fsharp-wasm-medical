@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- FSharp.Wasm.Medical: the planning core of the medical information and planning system: instants and civil dates in whole minutes, half-open intervals, the opening hours of a person, a room or a device,
+       and a schedule of appointments that refuses a double booking and says why (every conflict, not only the first) and finds the common free time of several resources.  Pure functions of a schedule;
+       it knows nothing of medicine and holds no personal data (a subject is an opaque id).  Runs under .NET and as WasmGC and is tested both ways. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>preview</LangVersion>
+    <IsPackable>true</IsPackable>
+    <Description>The planning core of a medical information and planning system: minutes and civil dates, intervals, opening hours, resources and a schedule that refuses double bookings and finds common free time. Runs under .NET and as WebAssembly GC.</Description>
+    <PackageTags>planning;scheduling;medical</PackageTags>
+    <RootNamespace>FSharp.Wasm.Medical</RootNamespace>
+    <PackageId>FSharp.Wasm.Medical</PackageId>
+    <NuGetAudit>false</NuGetAudit>
+    <NoWarn>$(NoWarn);NU1900;NETSDK1188</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Time.fs" />
+    <Compile Include="Interval.fs" />
+    <Compile Include="Planning.fs" />
+  </ItemGroup>
+</Project>

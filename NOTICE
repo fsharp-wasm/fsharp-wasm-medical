@@ -1,0 +1,11 @@
+fsharp-wasm-medical
+Copyright 2026 The fsharp-wasm contributors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Components that are not part of this work and keep their own licence:
+  lib/fsharp-wasm-core, lib/wasmecto   git submodules (Apache-2.0)
+(The compiler, fsharp-wasm, is not part of this repository; it is used as a release binary or a checkout.)
+
+The calendar arithmetic in src/FSharp.Wasm.Medical/Time.fs follows Howard Hinnant's public-domain algorithms for civil dates
+(https://howardhinnant.github.io/date_algorithms.html).
