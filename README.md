@@ -11,9 +11,8 @@ The planning core of a medical information and planning system (doctor, veterina
 It holds no personal data: the subject of an appointment is an opaque id. See `AGENTS.md` for the rules of this domain.
 
 ```bash
-git submodule update --init
-bash build/test.sh dotnet     # the suites under .NET
-bash build/test.sh wasm       # the same suites compiled to WebAssembly GC (needs FSHARP_WASM_DIR and FSHARP_COMPILER, wasm-tools, node)
+bash build/test.sh dotnet     # the suites under .NET (no submodules: the libraries are NuGet packages, one version in Directory.Build.targets)
+bash build/test.sh wasm       # the same suites compiled to WebAssembly GC (the compiler is the tool of .config/dotnet-tools.json; needs wasm-tools, node and FSHARP_WASM_DIR, a checkout of fsharp-wasm for tests/Wasm/run.mjs)
 ```
 
 Licensed under Apache-2.0.
