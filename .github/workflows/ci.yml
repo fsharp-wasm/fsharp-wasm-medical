@@ -30,7 +30,6 @@ jobs:
     runs-on: ubuntu-24.04   # Playwright does not support chromium on ubuntu-latest (26.04) yet
     steps:
       - uses: actions/checkout@v6
-        with:
 
       # the runner of the suites compiled to WebAssembly (tests/Wasm of the compiler's release tag); the compiler itself is the tool of .config/dotnet-tools.json
       - name: Runner of the WebAssembly suites
